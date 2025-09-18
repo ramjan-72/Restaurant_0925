@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delightful Bites Restaurant</title>
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Delightful Bites</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#bookyourtable">Book Your Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="content-section">
+      <h2>Welcome to Delightful Bites!</h2>
+      <p>
+        Enjoy delicious, fresh, and exciting cuisine in the heart of the city.<br><br>
+        "Welcome to Delightful Bites - Where taste meets tradition."<br>
+        "Come hungry. Leave happy."<br>
+        "A seat at our table is waiting for you."
+      </p>
+      <button onclick="location.href='#menu'">See Our Menu</button>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="content-section">
+      <h2>Our Menu</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>Margherita Pizza</h3>
+          <p>Classic pizza with fresh tomatoes, mozzarella, and basil. <span class="price">₹199</span></p>
+        </div>
+        <div class="menu-item">
+          <h3>Chicken Alfredo Pasta</h3>
+          <p>Creamy alfredo sauce with grilled chicken and parmesan. <span class="price">₹299</span></p>
+        </div>
+        <div class="menu-item">
+          <h3>Caesar Salad</h3>
+          <p>Crisp romaine lettuce tossed with Caesar dressing, croutons, and parmesan. <span class="price">₹149</span></p>
+        </div>
+        <div class="menu-item">
+          <h3>Tiramisu</h3>
+          <p>Traditional Italian dessert with espresso-soaked ladyfingers. <span class="price">₹299</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="content-section">
+      <h2>About Us</h2>
+      <p>
+        Delightful Bites is a family-owned restaurant founded in 2010, dedicated to serving fresh and flavorful dishes inspired by Italian cuisine. Our chefs use only the best ingredients for a memorable dining experience.<br><br>
+        Welcome to Delightful Bites! We’re here to serve delicious food made with fresh ingredients and lots of love. Whether you're stopping by for a quick bite, a family dinner, or a special celebration, we want you to feel right at home.<br><br>
+        Our team cares about good food and great service. Every dish on our menu is made with care to make sure you enjoy every bite.<br><br>
+        Thank you for choosing us — we're happy to have you here and hope to see you again soon!
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="content-section">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+
+    <!-- Book Table -->
+    <section id="bookyourtable" class="content-section">
+      <h2>Book Your Table</h2>
+      <form id="bookingForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="date" name="date" required>
+        <input type="time" name="time" required>
+        <input type="number" name="guests" placeholder="Number of Guests" required>
+        <button type="submit">Book Now</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Delightful Bites. All rights reserved.</p>
+  </footer>
+
+  <!-- Link to JS -->
+  <script src="script.js"></script>
+</body>
+</html>
